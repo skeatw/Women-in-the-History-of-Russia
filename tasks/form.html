@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <!--<meta name="viewport" content="width=device-width, initial-scale=1.0">-->
+    <title>Контактная информация</title>
+</head>
+<body>
+    <form>
+        <label for="user_name">Имя</label>
+        <input id="user_name" name="name" type="text">
+        <br>
+        <label for="emaill">Email</label>
+        <input id="emaill" type="email" required>
+        <br>
+        <label for="kat-obr">Категория обращения</label>
+        <select id="kat-obr">
+            <option value="feedback">Общий отзыв</option>
+            <option value="complain">Жалоба и предложения</option>
+            <option value="support">Техническая проблема</option>
+            <option value="cooperation">Сотрудничество</option>
+        </select>
+        <br>
+        <textarea rows="10" cols="20" placeholder="Оставить отзыв"></textarea>
+        <button type="submit">Отправить</button>
+    </form>
+</body>
+</html>

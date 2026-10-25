@@ -1,0 +1,169 @@
+/*
+TODO: 
+    1) Нужно на странице heroines сделать так, чтобы фото
+    Касперской не сжималось. Можно все блоки объединить в один
+    блок div или section. Потом настраивать черз flex.
+    2) Написать стили (а может и создать макеты) для страниц,
+    где представленна подробная информация о героинях.
+
+
+/*Cormorant Garamond - основной текст
+Alice -  заголовки*/
+
+@font-face {
+    font-family: 'Alice';
+    src: url('/fonts/Alice-Regular.ttf');
+    font-weight: 100;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Cormorant Garamond';
+    src: url('/fonts/Cormorant_Garamond/CormorantGaramond-VariableFont_wght.ttf');
+    font-weight: 400;
+    font-style: normal;
+}
+
+html {
+    background-color: #f5efe6;
+}
+
+header {
+    border-bottom: 1px solid black;
+    display: flex;
+    justify-content: space-between;
+}
+
+.header-title {
+    width: fit-content;
+    margin-left: 50px;
+    font-size: 24px;
+    font-family: 'Alice';
+}
+nav {
+    display: flex;
+    align-items: center;
+    gap: 82px;
+    margin-right: 50px;
+    font-family: 'Alice';
+    font-size: 24px;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+}
+nav a.active {
+    text-decoration: underline;
+    color: #3E5A4F;
+}
+main {
+    font-family: 'Cormorant Garamond';
+}
+
+
+/*#gradient {
+    display: flex;
+    justify-content: flex-end;
+    background-image: linear-gradient(to left, transparent, #f5efe6), url('/images/index_kovalevskay.png');
+    background-size: cover;
+    background-position: center;
+    height: auto;
+    width: auto;
+}*/
+
+#gradient {
+    position: relative;
+    min-height: 486px;
+    padding: 40px;
+    box-sizing: border-box;
+    background-color: #f5efe6;
+    overflow: hidden;
+}
+
+#gradient img {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+    width: auto;
+    max-width: 60%;
+    object-fit: contain;
+    object-position: right center;
+
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 60%);
+    mask-image: linear-gradient(to right, transparent 0%, black 60%);
+}
+
+h1.text-gradient {
+    font-size: 54px;
+    font-weight:400;
+}
+
+h2.text-gradient {
+    font-size: 32px;
+    font-weight: 100;
+}
+
+.text-gradient { 
+    margin-left: 50px;
+}
+
+#button-to-heroines {
+    font-size: 40px;
+    color: white;
+    text-decoration: none;
+    background-color: #3E5A4F;
+    padding: 2px 26px;
+    border-radius: 10px;
+    margin-left: 50px;
+}
+
+footer {
+    background-color: #64796B;
+    color: #F5EFE6;
+}
+
+#hero {
+    padding-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+
+}
+
+.heroines {
+    flex: 1;
+    border: 1px solid black;;
+    border-color: black;
+    border-radius: 10px;
+    /*width: 460px;
+    height: 530px;*/
+    font-size: 24px;
+
+}
+
+.heroines img {
+    float: left;
+    margin-left: 20px;
+    margin-top: 20px;
+    margin-right: 10px;
+    height: 200px;
+    width: auto;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.heroines p {
+    margin: 20px 15px;
+}
+
+
+.heroines a {
+    display: flex;
+    justify-content: center;
+    font-family: 'Alice';
+    color: #3E5A4F;
+    text-decoration: none;
+}
+
