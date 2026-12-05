@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная №4</title>
+</head>
+<body>
+    <h1 style="text-align: center;">Лабораторная №4</h1>
+    <p style="text-align: center;">
+        <b>Цель работы:</b> Изучение применения данных, операторов, переменных 
+        и функций в JS.
+    </p>
+    <section>
+        <h2>Задание 1.</h2>
+        <p>
+            Переделайте приведенный код так,
+            чтобы в нем использовались операции +=,
+            -=, *=, /=, ++, --. Количество строк кода
+            при этом не должно измениться. Код для переделки:
+            <code>
+                <pre>
+                    let num = 1;
+                    num = num + 12;
+                    num = num - 14;
+                    num = num * 5;
+                    num = num / 7;
+                    num = numm + 1;
+                    num = num - 1;
+                    alert(num);
+                </pre>
+            </code>
+        </p>
+        <button onclick="taskOne()">Решить</button>
+        <h3>Решение</h3>
+        <code>
+            <pre>
+                    function taskOne() {
+                        let num = 1
+                        num += 12
+                        num -= 14
+                        num *= 5
+                        num /= 7
+                        num++
+                        num--
+                        alert(num)
+                    }
+            </pre>
+        </code>
+    </section>
+
+    <section>
+        <h2>Задание 2.</h2>
+        <p>
+            Создайте переменные a и b. Выведите на экран их
+            сумму, разность, произведение и частное.
+        </p>
+        <button onclick="taskTwo()">Решить</button>
+        <h3>Решение</h3>
+            <code>
+                <pre>
+                    function taskTwo(){
+                        let a = 5
+                        let b = 27
+                        alert(`${a} + ${b} = ${a + b}\n` +
+                            `${a} - ${b} = ${a - b}\n` +
+                            `${a} * ${b} = ${a * b}\n` +
+                            `${a} / ${b} = ${a / b}\n`
+                            )
+                    }
+            </code>
+    </section>
+
+    <section>
+        <h2>Задание 3.</h2>
+        <p>
+            Создайте переменные <code>str1 = 'Привет, '</code>
+            и <code>str2 = 'Мир!'.</code> С помощью этих переменных
+            и операций сложения строк выведите на экран фразу
+            <b>"Привет, Мир!"</b>.
+        </p>
+        <button onclick="taskThree()">Решить</button>
+        <h3>Решение</h3>
+            <code>
+                <pre>
+                    function taskThree() {
+                        let str1 = "Привет, "
+                        let str2 = "Мир!"
+                        alert(str1 + str2)
+                    }
+                </pre>
+            </code>
+        
+    </section>
+
+    <section>
+        <h2>Задание 4.</h2>
+        <p>
+            Создайте переменную <code>str</code> и присвойте ей значение
+            <code>'abcde'</code>. Обращаясь к отдельным символам строки
+            выведите в консоль символ <code>'a'</code>, символ <code>'c'</code>,
+            символ <code>'e'</code>
+        </p>
+        <button onclick="taskFour()">Решить</button>
+        <h3>Решение</h3>
+            <code>
+                <pre>
+                    function taskFour() {
+                        let str = "abcde"
+                        alert(str[0] + " " + str[2] + " " + str[4])
+                    }
+                </pre>
+            </code>
+    </section>
+
+    <section>
+        <h2>Задание 5.</h2>
+        <p>
+            Запросите у пользователя число с помощью
+            встроенной функции <code>prompt</code>. Если введенное
+            число больше нуля и меньше 5-ти, то выведите "Верно",
+            иначе выведите "Неверно".
+        </p>
+        <button onclick="taskFive()">Решить</button>
+        <h3>Решение</h3>
+            <code>
+                <pre>
+                    function taskFive() {
+                        let num = Number(prompt("Введите число", "3"))
+                        if (num > 0 && num < 5) 
+                            alert("Верно")
+                        else 
+                            alert("Неверно")
+                    }
+                </pre>
+            </code>
+    </section>
+
+    <section>
+        <h2>Задание 6.</h2>
+        <p>
+            Дана строка <code>'aaa@@@bbb@@@ccc'</code>. Замените
+            все @ на "!".
+        </p>
+        <button onclick="taskSix()">Решить</button>
+        <h3>Решение</h3>
+            <code>
+                <pre>
+                    function taskSix() {
+                        let str = "aaa@bbb@ccc"
+                        str = str.replaceAll("@", "!");
+                        alert(str)
+                    }
+                </pre>
+            </code>
+    </section>
+
+
+    <section>
+        <h2>Задание 7.</h2>
+        <p>
+            Дана строка <b>"Я учусь на ИРИТ!"</b>. Найдите 
+                количество символов в этой строке.
+            </b>
+        </p>
+        <button onclick="taskSeven()">Решить</button>
+        <h3>Решение</h3>
+            <code>
+                <pre>
+                    function taskSeven() {
+                        let str = "Я учусь на ИРИТ!"
+                        alert(str.length)
+                    }
+                </pre>
+            </code>
+    </section>
+
+    <section>
+        <h2>Задание 8.</h2>
+        <p>
+            С помощью двух вложенных циклов нарисуйте следущую
+            пирамидку: 
+            <code>
+                <pre>
+                    1
+                    22
+                    333
+                    4444
+                    55555
+                    666666
+                    7777777
+                    88888888
+                    999999999
+                </pre>
+            </code>
+        </p>
+        <button onclick="taskEight()">Решить</button>
+        <h3>Решение</h3>
+            <code>
+                <pre>
+                    function taskEight() {
+                        let str = ""
+                        for (let i = 1; i < 10; ++i){
+                            let s = ""
+                            for (let j = 0; j < i; ++j){
+                                s += String(i)
+                            }
+                            str += s + "\n"
+                        }
+                        alert(str)
+                    }
+                </pre>
+            </code>
+    </section>
+
+    <section>
+        <h2>Задание 9.</h2>
+        <p>
+           У прямоугольного треугольника две стороны n (со значение 3)
+           и m (со значением 4). Найдите гипотенузу k по теореме Пифагора.
+        </p>
+        <button onclick="taskNine()">Решить</button>
+        <h3>Решение</h3>
+            <code>
+                <pre>
+                    function taskNine() {
+                        let n = 3
+                        let m = 4
+                        let k = Math.sqrt(n * n + m * m)
+                        alert(k)
+                    }
+                </pre>
+            </code>
+    </section>
+
+    <section>
+        <h2>Задание 10.</h2>
+        <p>
+            С помощью confirm выведите окно с сообщением:
+            "Нажмите ОК или Отмена" и двумя кнопками - "ОК" и 
+            "Отмена", позволяя пользователю выбрать одну из них.
+            С помощью метода alert() выведите название нажатой
+            пользователем кнопки.
+        </p>
+        <button onclick="taskTen()">Решить</button>
+        <h3>Решение</h3>
+            <code>
+                <pre>
+                    function taskTen() {
+                        let btn = confirm("Нажмите ОК или Отмена")
+                        if (btn) {
+                            alert("ОК")
+                        } else {
+                            alert("Отмена")
+                        }
+                    }
+                </pre>
+            </code>
+    </section>
+
+    <section>
+        <h2>Задание 11.</h2>
+        <p>
+            Создайте страницу, которая сначала выводит окно с запросом:
+            "Введите свое имя". После ввода пользователя имени на странице
+            должно появиться окно с запросом подтверждения: "Введенное имя
+            правильное?". И, наконец, после того, как пользователь нажмет
+            кнопку подтверждения "ОК" должно появиться окно приветствия:
+            "Здравствуйте, введенное_имя". При решении задачи используются
+            все три метода. Если пользователь нажмет "Отмена" выведите
+            сообщение "Имя введено неправильно".
+        </p>
+        <button onclick="window.open('taskEleven.html', '_blank')">Открыть страницу</button>
+        
+    </section>
+
+    <section>
+        <h2>Задание 12.</h2>
+        <p>
+            Запросите у пользователя поочередно 3 числа. Определите
+            наибольшое число и выведите его на экран.
+        </p>
+        <button onclick="taskTwelve()">Решить</button>
+        <h3>Решение</h3>
+            <code>
+                <pre>
+                    function taskTwelve() {
+                        let num1 = Number(prompt("Введите 1-ое число"))
+                        let num2 = Number(prompt("Введите 2-ое число"))
+                        let num3 = Number(prompt("Введите 3-ое число"))
+                        if (num1 >= num2 && num1 >= num3) {
+                            alert(num1)
+                        } else if (num2 >= num1 && num2 >= num3) {
+                            alert(num2)
+                        } else {
+                            alert(num3)
+                        }
+                    }
+                </pre>
+            </code>
+    </section>
+
+    <section>
+        <h2>Задание 13.</h2>
+        <p>
+            Пользователь вводит через <code>prompt</code> трехзначное
+            число. Проверить трехзначное число на четность и найти сумму его 
+            цифр, если четное, или произведение его цифр, если число нечетное.
+            Показать сообщение об ошибке если пользователь ввел не трехзначное
+            число.
+        </p>
+        <button onclick="taskThirteen()">Решить</button>
+        <h3>Решение</h3>
+            <code>
+                <pre>
+                    function taskThirteen() {
+                        let num = Number(prompt("Введите трехзначное число", "555"))
+                        if (num > 99 && num < 1000) {
+                            if (num % 2 === 0){
+                                let sum = 0
+                                while (num > 0){
+                                    sum += num % 10
+                                    num = Math.floor(num / 10)
+                                }
+                                alert(sum)
+                            } else if (num % 2 !== 0) {
+                                let p = 1
+                                while (num > 0) {
+                                    p *= num % 10
+                                    num = Math.floor(num / 10)
+                                }
+                                alert(p)
+                            }
+                        } else {
+                            alert("Ошибка! Нужно ввести трехзначное число")
+                        }
+                    }
+                </pre>
+            </code>
+    </section>
+
+    <section>
+        <h2>Задание 14.</h2>
+        <p>
+            Пользователь вводит значение переменной <code>num</code>.
+            Переменная <code>num</code> может принимать 4 числовых значения:
+            1, 2, 3 или 4. Если она имеет значение <b>1</b>, то в переменную
+            <code>result</code> запишите "весна", если имеет значение <b>2</b> - 
+            "лето" и так далее. Решите задачу через <code>switch-case</code>.
+        </p>
+        <button onclick="taskFourteen()">Решить</button>
+        <h3>Решение</h3>
+            <code>
+                <pre>
+                    function taskFourteen() {
+                        let num = Number(prompt("Введите число от 1 до 4", "4"))
+                        switch (num){
+                            case 1:
+                                alert("Весна")
+                                break
+                        
+                            case 2:
+                                alert("Лето")
+                                break
+                            
+                            case 3:
+                                alert("Осень")
+                                break
+                            
+                            case 4:
+                                alert("Зима")
+                                break
+                            }
+                        }
+                </pre>
+            </code>
+    </section>
+
+    <section>
+        <h2>Задание 15.</h2>
+        <p>
+            Пользователь вводит целое число. Напишите код, который
+            выведет число, обратное по порядку составляющих его цифр 
+            введенному. Например, введено 9876, надо вывести 6789.
+            Решите задачу через цикл <code>while</code>.
+        </p>
+        <button onclick="taskFifteen()">Решить</button>
+        <h3>Решение</h3>
+            <code>
+                <pre>
+                    function taskFifteen() {
+                        let num = Number(prompt("Введите число", "123"))
+                        let result = ""
+                        while (num > 0) {
+                            result += String(num % 10)
+                            num = Math.floor(num / 10)
+                        }
+                        alert(result)
+                    }
+                </pre>
+            </code>
+    </section>
+
+    <section>
+        <h2>Задание 16.</h2>
+        <p>
+            Напишите цикл, который предлагает <code>prompt</code>
+            ввести число. Если посетитель ввел число - попросите
+            ввести еше раз, и так далее. Цикло должен спрашивать ввести 
+            число пока посетитель не введет 0, либо пока не нажмет Cancel (ESC).
+            После ввода нуля, показать количество чисел, которые были введены,
+            их общую сумму и среднее арифметическое.
+        </p>
+        <button onclick="taskSixteen()">Решить</button>
+        <h3>Решение</h3>
+            <code>
+                <pre>
+                    function taskSixteen() {
+                        let num = Number(prompt("Введите число", "555"))
+                        let total = 0
+                        let cnt = 0
+                        
+                        while (num !== 0) {
+                            total += num
+                            cnt++
+                            num = Number(prompt("Введите число", "555"))
+                        }
+                        
+                        alert(
+                            `Количество введенных чисел: ${cnt}\n` + 
+                            `Сумма чисел: ${total}\n` +
+                            `Среднее арифметическое чисел: ${total / cnt}`
+                            )
+                        }
+                </pre>
+            </code>
+    </section>
+
+    <section>
+        <h2>Задание 17.</h2>
+        <p>
+            Создайте функцию, которая возращает квадрат 
+            числа. Число передается параметром
+        </p>
+        <button onclick="alert(taskSeventeen(25))">Решить</button>
+        <h3>Решение</h3>
+            <code>
+                <pre>
+                    function taskSeventeen(num) {
+                        return num ** 2
+                    }
+                </pre>
+            </code>
+    </section>
+
+    <section>
+        <h2>Задание 18.</h2>
+        <p>
+            Создайте функцию, которая параметром число
+            от 1 до 7, а возвращает день недели на русском
+            языке.
+        </p>
+        <button onclick="alert(taskEighteen(5))">Решить</button>
+        <h3>Решение</h3>
+            <code>
+                <pre>
+                    function taskEighteen(day) {
+                        switch (day){
+                            case 1:
+                                return "Понедельник"
+                            
+                            case 2:
+                                return "Вторник"
+                            
+                            case 3:
+                                return "Среда"
+                                
+                            case 4:
+                                return "Четверг"
+                                
+                            case 5:
+                                return "Пятница"
+                                
+                            case 6:
+                                return "Суббота"
+                                
+                            case 7:
+                                return "Воскресенье"
+                        }
+                    }
+                </pre>
+            </code>
+    </section>
+
+    <section>
+        <h2>Задание 19.</h2>
+        <p>
+            Создайте функцию позволяющую нарисовать пирамиду, как показано
+            на рисунке, только у вашей пирамиды количество рядов задается пользователем
+            через <code>prompt</code>
+            <code>
+                <pre>
+                    x
+                    xx
+                    xxx
+                    xxxx
+                </pre>
+            </code>
+        </p>
+        <button onclick="taskNineteen()">Решить</button>
+        <h3>Решение</h3>
+            <code>
+                <pre>
+                    function taskNineteen() {
+                        let n = Number(prompt("Введите количество рядов", "5"))
+                        let piramida = ""
+                        
+                        for (let i = 1; i < n + 1; ++i){
+                            let s = ""
+                            for (let j = 0; j < i; ++j){
+                                s += "x"
+                            }
+                            piramida += s + "\n"
+                        }
+                        
+                        alert("Ваша пирамида: \n" + piramida)
+                    }
+                </pre>
+            </code>
+    </section>
+
+    <section>
+        <h2>Задание 20.</h2>
+        <p>
+           Создайте анонимную функцию, которая параметром принимает число и проверяет,
+           что оно больше нуля и меньше 10. Если это верно - функция возвращает <b>true</b>,
+           если не так - <b>false</b>
+        </p>
+        <button onclick="taskTwenty()">Решить</button>
+        <h3>Решение</h3>
+            <code>
+                <pre>
+                    function taskTwenty() {
+                        let func = function(num) {
+                            return num > 0 && num < 10
+                        }
+                        let n = Number(prompt("Введите число", "5"))
+                        alert(func(n))
+                    }
+                </pre>
+            </code>
+    </section>
+
+    <section>
+        <h2>Задание 21.</h2>
+        <p>
+            Создайте стрелочную функцию, которая получает переменные
+            a1, a2, a3, a4, a5, x через атрибуты. Найдите значение
+            выражения: <b>a1*x^4 + a2*x^3 + a3*x^2 + a4*x + a5</b>.
+        </p>
+        <button onclick="taskTwentyOne()">Решить</button>
+        <h3>Решение</h3>
+            <code>
+                <pre>
+                    function taskTwentyOne() {
+                        let func = (a1, a2, a3, a4, a5, x) => {
+                            return a1 * x ** 4 + a2 * x ** 3 + a3 * x ** 2 + a4 * x + a5 
+                        }
+                        
+                        let a1 = Number(prompt("Введите значние параметра a1", "5"))
+                        let a2 = Number(prompt("Введите значние параметра a2", "5"))
+                        let a3 = Number(prompt("Введите значние параметра a3", "5"))
+                        let a4 = Number(prompt("Введите значние параметра a4", "5"))
+                        let a5 = Number(prompt("Введите значние параметра a5", "5"))
+                        let x = Number(prompt("Введите значние параметра x", "5"))
+                        
+                        alert(func(a1, a2, a3, a4, a5, x))
+                    }
+                </pre>
+            </code>
+    </section>
+
+    <section>
+        <h2>Задание 22.</h2>
+        <p>
+            Создайте рекурсивную функцию вычисления чисел Фибоначчи.
+        </p>
+        <button onclick="taskTwentyTwo()">Решить</button>
+        <h3>Решение</h3>
+            <code>
+                <pre>
+                    function fibonacci(num) {
+                        if (num === 1) {
+                            return 1
+                        } else if (num === 0) {
+                            return 0
+                        } else {
+                            return fibonacci(num - 2) + fibonacci(num - 1)
+                        }
+                    }
+                </pre>
+            </code>
+    </section>
+
+    <section>
+        <h2>Задание 23.</h2>
+        <p>
+            Напишите функцию <b>a</b>, которая принимает в качесвте аргумента
+            анонимную функцию. Функция <b>a</b> запрашивает у пользователя
+            число, а передаваемая анонимная функция выводит его в консоль.
+        </p>
+        <button onclick="taskTwentyThree()">Решить</button>
+        <h3>Решение</h3>
+            <code>
+                <pre>
+                    function a(callback) {
+                        let num = Number(prompt("Введите число", "5"))
+                        callback(num)
+                    }
+                    
+                    function taskTwentyThree() {
+                        a(function(num) {
+                            console.log(num)
+                        })
+                    }
+                </pre>
+            </code>
+    </section>
+
+
+    <script src="Laboratory_4.js"></script>
+</body>
+</html>

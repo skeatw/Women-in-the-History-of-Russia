@@ -2,16 +2,16 @@
 <html>
 <head>
     <meta charset="UTF-8">
-    <!--<meta name="viewport" content="width=device-width, initial-scale=1.0">-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Контактная информация</title>
 </head>
 <body>
-    <form>
+    <form method="post" action="" id="lalala">
         <label for="user_name">Имя</label>
         <input id="user_name" name="name" type="text">
         <br>
         <label for="emaill">Email</label>
-        <input id="emaill" type="email" required>
+        <input id="emaill" name="email" type="email" required>
         <br>
         <label for="kat-obr">Категория обращения</label>
         <select id="kat-obr">
@@ -22,7 +22,15 @@
         </select>
         <br>
         <textarea rows="10" cols="20" placeholder="Оставить отзыв"></textarea>
-        <button type="submit">Отправить</button>
+        <button type="submit" onclick="foo(event)">Отправить</button>
     </form>
+
+    <script>
+        function foo(event) {
+            event.preventDefault()
+            document.getElementById('lalala').style.display = 'None'
+            alert("Форма отправлена!")
+        }
+    </script>
 </body>
 </html>
