@@ -632,3 +632,89 @@ video {
         padding: 1rem;
     }
 }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: #fff;
+}
+
+th, td {
+    border: 1px solid #3E5A4F;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #3E5A4F;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #F5EFE6;
+}
+
+
+#feedback {
+    width: 100%;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: #F5EFE6;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+#feedback label {
+    color: #3E5A4F;
+    font-size: 19px;
+    font-weight: 500;
+}
+
+#feedback input:not([type="radio"]),
+#feedback select,
+#feedback textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #3E5A4F;
+    border-radius: 6px;
+    background-color: white;
+    font-family: inherit;
+    font-size: 17px;
+    box-sizing: border-box;
+}
+
+#feedback textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+#feedback p {
+    margin-bottom: 0;
+    color: #3E5A4F;
+    font-size: 19px;
+}
+
+#feedback input[type="radio"] {
+    accent-color: #3E5A4F;
+    transform: scale(1.2);
+}
+
+#feedback button {
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #3E5A4F;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#feedback button:hover {
+    background-color: #293F36;
+}

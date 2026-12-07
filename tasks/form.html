@@ -6,31 +6,27 @@
     <title>Контактная информация</title>
 </head>
 <body>
-    <form method="post" action="" id="lalala">
+    <h1 id="hello"></h1>
+    <p id="success"></p>
+    <form id="lalala">
         <label for="user_name">Имя</label>
-        <input id="user_name" name="name" type="text">
+        <input required id="user_name" name="name" type="text">
         <br>
         <label for="emaill">Email</label>
-        <input id="emaill" name="email" type="email" required>
+        <input required id="emaill" name="email" type="email" required>
         <br>
         <label for="kat-obr">Категория обращения</label>
-        <select id="kat-obr">
+        <select id="kat-obr" name="category">
             <option value="feedback">Общий отзыв</option>
             <option value="complain">Жалоба и предложения</option>
             <option value="support">Техническая проблема</option>
             <option value="cooperation">Сотрудничество</option>
         </select>
         <br>
-        <textarea rows="10" cols="20" placeholder="Оставить отзыв"></textarea>
-        <button type="submit" onclick="foo(event)">Отправить</button>
+        <textarea required id="otziv" name="message" rows="10" cols="20" placeholder="Оставить отзыв"></textarea>
+        <button type="submit">Отправить</button>
     </form>
 
-    <script>
-        function foo(event) {
-            event.preventDefault()
-            document.getElementById('lalala').style.display = 'None'
-            alert("Форма отправлена!")
-        }
-    </script>
+    <script src="/scripts/form.js"></script>
 </body>
 </html>

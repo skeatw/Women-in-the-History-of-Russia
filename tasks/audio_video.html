@@ -2,15 +2,20 @@
 <html>
 <head>
     <meta charset="UTF-8">
-    <!--<meta name="viewport" content="width=device-width, initial-scale=1.0">-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Аудио и видео</title>
 </head>
 <body>
-    <video controls width="500">
-        <source src="/tasks/media/video.mp4" type="video/mp4">
-    </video>
-    <audio controls>
-        <source src="/tasks/media/Lil_Peep_-_Star_Shopping_(Pesni.CC).mp3" type="audio/mpeg">
-    </audio>
+    <video id="video" src="/tasks/media/video.mp4" width="500" controls></video> <br>
+    <button id="backwardVideo">&lt;</button>
+    <button id="pauseVideo">&#9633;</button>
+    <button id="goVideo">&#9654;</button>
+    <button id="forwardVideo">&gt;</button> <br>
+    <audio id="audio" src="/tasks/media/Lil_Peep_-_Star_Shopping_(Pesni.CC).mp3" controls></audio> <br>
+    <button id="backwardAudio">&lt;</button>
+    <button id="pauseAudio">&#9633;</button>
+    <button id="goAudio">&#9654;</button>
+    <button id="forwardAudio">&gt;</button>
+    <script src="/scripts/videoaudiu.js"></script>
 </body>
 </html>
