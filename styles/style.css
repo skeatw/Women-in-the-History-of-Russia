@@ -508,3 +508,60 @@ figure figcaption a {
 figure figcaption a:hover {
     color: #293F36;
 }
+
+#reviews {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 25px;
+}
+
+#reviews h2 {
+    color: #3E5A4F;
+    margin-bottom: 20px;
+}
+
+#noReviews {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    color: #777;
+    font-style: italic;
+    margin: 15px 0;
+}
+
+#reviews article {
+    background-color: #F5EFE6;
+    border-left: 4px solid #3E5A4F;
+    border-radius: 8px;
+    padding: 20px 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+#reviews article h3 {
+    color: #3E5A4F;
+    font-family: 'Alice', serif;
+    font-size: 22px;
+    margin: 0 0 12px;
+}
+
+#reviews article p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 19px;
+    line-height: 1.5;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+
+.alertify-notifier.ajs-right .ajs-message {
+    background: #DCE5DC !important;
+    color: #3E5A4F !important;
+    border: 1px solid #3E5A4F !important;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(62, 90, 79, 0.15);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    padding: 14px 20px;
+    text-shadow: none !important;
+    opacity: 1;
+}

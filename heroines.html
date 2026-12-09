@@ -3,7 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/alertify.min.css">
+    <link rel="stylesheet" href="styles/default.min.css">
     <link rel="stylesheet" href="styles/style.css">
+
     <title>Героини</title>
 </head>
 <body>
@@ -60,7 +63,7 @@
             <label for="email">Ваша почта</label>
             <input type="email" name="email" id="email" required>
             <label for="favoriteHeroine">Выберите героиню, которая нравиться больше всего</label>
-            <select id="favoriteHeroine" name="favoriteHeroine">
+            <select id="favoriteHeroine" name="favoriteHeroine" required>
                 <option value="AnnaAhmatova">Анна Ахматова</option>
                 <option value="KasperskayaNataliya">Наталья Касперская</option>
                 <option value="Kovalevskay">Софья Ковалевская</option>
@@ -79,9 +82,17 @@
 
             <button type="submit">Отправить отзыв</button>
         </form>
+        <section id="reviews">
+            <h2>Отзывы:</h2>
+            <p id="noReviews">Пока нет отзывов.</p>
+        </section>
     </main>
     <footer>
         <p>Мольковой Марии 26-ИСТ-3</p>
     </footer>
+    <script src="scripts/jquery-4.1.0.min.js"></script>
+    <script src="scripts/jquery-4.1.0.min.js"></script>
+    <script src="scripts/alertify.min.js"></script>
+    <script src="scripts/feedback.js"></script>
 </body>
 </html>
